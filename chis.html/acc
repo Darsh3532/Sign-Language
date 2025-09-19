@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese Language Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #9e2a2f;ss
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        main {
+            padding: 20px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #9e2a2f;
+        }
+
+        .question {
+            margin-bottom: 15px;
+        }
+
+        .question h3 {
+            font-size: 18px;
+        }
+
+        .question input {
+            margin-right: 10px;
+        }
+
+        button {
+            background-color: #9e2a2f;
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #7d1e1b;
+        }
+
+        #feedback {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #e9e9e9;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chinese Language Quiz</h1>
+    </header>
+
+    <main>
+        <form id="quizForm">
+            <!-- Question 1 -->
+            <div class="question">
+                <h3>1. What is the Mandarin word for "hello"?</h3>
+                <input type="radio" name="q1" value="A" id="q1A"><label for="q1A">A. Nǐ hǎo</label><br>
+                <input type="radio" name="q1" value="B" id="q1B"><label for="q1B">B. Zài jiàn</label><br>
+                <input type="radio" name="q1" value="C" id="q1C"><label for="q1C">C. Xièxiè</label><br>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="question">
+                <h3>2. How many tones does Mandarin Chinese have?</h3>
+                <input type="radio" name="q2" value="A" id="q2A"><label for="q2A">A. 4</label><br>
+                <input type="radio" name="q2" value="B" id="q2B"><label for="q2B">B. 5</label><br>
+                <input type="radio" name="q2" value="C" id="q2C"><label for="q2C">C. 6</label><br>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question">
+                <h3>3. What does "谢谢" (Xièxiè) mean?</h3>
+                <input type="radio" name="q3" value="A" id="q3A"><label for="q3A">A. Thank you</label><br>
+                <input type="radio" name="q3" value="B" id="q3B"><label for="q3B">B. Sorry</label><br>
+                <input type="radio" name="q3" value="C" id="q3C"><label for="q3C">C. Goodbye</label><br>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="question">
+                <h3>4. What is the meaning of "中国" (Zhōngguó)?</h3>
+                <input type="radio" name="q4" value="A" id="q4A"><label for="q4A">A. China</label><br>
+                <input type="radio" name="q4" value="B" id="q4B"><label for="q4B">B. Japan</label><br>
+                <input type="radio" name="q4" value="C" id="q4C"><label for="q4C">C. Korea</label><br>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="question">
+                <h3>5. How do you say "goodbye" in Mandarin?</h3>
+                <input type="radio" name="q5" value="A" id="q5A"><label for="q5A">A. Zài jiàn</label><br>
+                <input type="radio" name="q5" value="B" id="q5B"><label for="q5B">B. Nǐ hǎo</label><br>
+                <input type="radio" name="q5" value="C" id="q5C"><label for="q5C">C. Hǎo</label><br>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="question">
+                <h3>6. What is the Chinese word for "teacher"?</h3>
+                <input type="radio" name="q6" value="A" id="q6A"><label for="q6A">A. Lǎoshī</label><br>
+                <input type="radio" name="q6" value="B" id="q6B"><label for="q6B">B. Xuéshēng</label><br>
+                <input type="radio" name="q6" value="C" id="q6C"><label for="q6C">C. Péngyǒu</label><br>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="question">
+                <h3>7. What does "早上好" (Zǎoshang hǎo) mean?</h3>
+                <input type="radio" name="q7" value="A" id="q7A"><label for="q7A">A. Good morning</label><br>
+                <input type="radio" name="q7" value="B" id="q7B"><label for="q7B">B. Good evening</label><br>
+                <input type="radio" name="q7" value="C" id="q7C"><label for="q7C">C. Good night</label><br>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="question">
+                <h3>8. How do you say "friend" in Mandarin?</h3>
+                <input type="radio" name="q8" value="A" id="q8A"><label for="q8A">A. Péngyǒu</label><br>
+                <input type="radio" name="q8" value="B" id="q8B"><label for="q8B">B. Jiārén</label><br>
+                <input type="radio" name="q8" value="C" id="q8C"><label for="q8C">C. Lǎoshī</label><br>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="question">
+                <h3>9. What is the meaning of "我是学生" (Wǒ shì xuéshēng)?</h3>
+                <input type="radio" name="q9" value="A" id="q9A"><label for="q9A">A. I am a student</label><br>
+                <input type="radio" name="q9" value="B" id="q9B"><label for="q9B">B. I am a teacher</label><br>
+                <input type="radio" name="q9" value="C" id="q9C"><label for="q9C">C. I am a doctor</label><br>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="question">
+                <h3>10. What does "你叫什么名字?" (Nǐ jiào shénme míngzì?) mean?</h3>
+                <input type="radio" name="q10" value="A" id="q10A"><label for="q10A">A. What is your name?</label><br>
+                <input type="radio" name="q10" value="B" id="q10B"><label for="q10B">B. How are you?</label><br>
+                <input type="radio" name="q10" value="C" id="q10C"><label for="q10C">C. Where are you from?</label><br>
+            </div>
+
+            <!-- Question 11 -->
+            <div class="question">
+                <h3>11. How do you say "thank you" in Mandarin?</h3>
+                <input type="radio" name="q11" value="A" id="q11A"><label for="q11A">A. Xièxiè</label><br>
+                <input type="radio" name="q11" value="B" id="q11B"><label for="q11B">B. Bù kèqì</label><br>
+                <input type="radio" name="q11" value="C" id="q11C"><label for="q11C">C. Hǎo</label><br>
+            </div>
+
+            <!-- Question 12 -->
+            <div class="question">
+                <h3>12. What is the Mandarin word for "family"?</h3>
+                <input type="radio" name="q12" value="A" id="q12A"><label for="q12A">A. Jiārén</label><br>
+                <input type="radio" name="q12" value="B" id="q12B"><label for="q12B">B. Péngyǒu</label><br>
+                <input type="radio" name="q12" value="C" id="q12C"><label for="q12C">C. Lǎoshī</label><br>
+            </div>
+
+            <!-- Question 13 -->
+            <div class="question">
+                <h3>13. What is "谢谢你" (Xièxiè nǐ) in English?</h3>
+                <input type="radio" name="q13" value="A" id="q13A"><label for="q13A">A. Thank you</label><br>
+                <input type="radio" name="q13" value="B" id="q13B"><label for="q13B">B. You're welcome</label><br>
+                <input type="radio" name="q13" value="C" id="q13C"><label for="q13C">C. Sorry</label><br>
+            </div>
+
+            <!-- Question 14 -->
+            <div class="question">
+                <h3>14. What does "老师" (Lǎoshī) mean?</h3>
+                <input type="radio" name="q14" value="A" id="q14A"><label for="q14A">A. Teacher</label><br>
+                <input type="radio" name="q14" value="B" id="q14B"><label for="q14B">B. Student</label><br>
+                <input type="radio" name="q14" value="C" id="q14C"><label for="q14C">C. Friend</label><br>
+            </div>
+
+            <!-- Question 15 -->
+            <div class="question">
+                <h3>15. How do you say "good evening" in Mandarin?</h3>
+                <input type="radio" name="q15" value="A" id="q15A"><label for="q15A">A. Wǎnshang hǎo</label><br>
+                <input type="radio" name="q15" value="B" id="q15B"><label for="q15B">B. Zǎoshang hǎo</label><br>
+                <input type="radio" name="q15" value="C" id="q15C"><label for="q15C">C. Xièxiè</label><br>
+            </div>
+
+            <!-- Question 16 -->
+            <div class="question">
+                <h3>16. What does "朋友" (Péngyǒu) mean?</h3>
+                <input type="radio" name="q16" value="A" id="q16A"><label for="q16A">A. Friend</label><br>
+                <input type="radio" name="q16" value="B" id="q16B"><label for="q16B">B. Family</label><br>
+                <input type="radio" name="q16" value="C" id="q16C"><label for="q16C">C. Teacher</label><br>
+            </div>
+
+            <!-- Question 17 -->
+           <div class="question">
+                <h3>17. What is the Mandarin word for "doctor"?</h3>
+                <input type="radio" name="q17" value="A" id="q17A"><label for="q17A">A. 医生 (Yīshēng)</label><br>
+                <input type="radio" name="q17" value="B" id="q17B"><label for="q17B">B. 学生 (Xuéshēng)</label><br>
+                <input type="radio" name="q17" value="C" id="q17C"><label for="q17C">C. 老师 (Lǎoshī)</label><br>
+            </div>
+        
+            <!-- Question 18 -->
+<div class="question">
+    <h3>18. What does "谢谢" (Xièxiè) mean?</h3>
+    <input type="radio" name="q18" value="A" id="q18A"><label for="q18A">A. Goodbye</label><br>
+    <input type="radio" name="q18" value="B" id="q18B"><label for="q18B">B. Thank you</label><br>
+    <input type="radio" name="q18" value="C" id="q18C"><label for="q18C">C. Sorry</label><br>
+</div>
+
+<!-- Question 19 -->
+<div class="question">
+    <h3>19. How do you say "hello" in Mandarin?</h3>
+    <input type="radio" name="q19" value="A" id="q19A"><label for="q19A">A. 你好 (Nǐhǎo)</label><br>
+    <input type="radio" name="q19" value="B" id="q19B"><label for="q19B">B. 再见 (Zàijiàn)</label><br>
+    <input type="radio" name="q19" value="C" id="q19C"><label for="q19C">C. 对不起 (Duìbuqǐ)</label><br>
+</div>
+
+<!-- Question 20 -->
+<div class="question">
+    <h3>20. What is the Mandarin word for "cat"?</h3>
+    <input type="radio" name="q20" value="A" id="q20A"><label for="q20A">A. 狗 (Gǒu)</label><br>
+    <input type="radio" name="q20" value="B" id="q20B"><label for="q20B">B. 鸟 (Niǎo)</label><br>
+    <input type="radio" name="q20" value="C" id="q20C"><label for="q20C">C. 猫 (Māo)</label><br>
+</div>
+
+<button type="button" onclick="submitQuiz()">Submit Quiz</button>
+        </form>
+
+        <div id="feedback"></div>
+    </main>
+
+    <script>
+        // Answer keys
+        const answers = {
+            q1: 'A',
+            q2: 'B',
+            q3: 'A',
+            q4: 'A',
+            q5: 'A',
+            q6: 'A',
+            q7: 'A',
+            q8: 'A',
+            q9: 'A',
+            q10: 'A',
+            q11: 'A',
+            q12: 'A',
+            q13: 'A',
+            q14: 'A',
+            q15: 'A',
+            q16: 'A',
+            q17: 'A',
+            q18: 'B',
+            q19: 'A',
+            q20: 'C',
+        };
+
+        function submitQuiz() {
+            let score = 0;
+            let feedback = '';
+
+            // Loop through the answers
+            for (let i = 1; i <= 20; i++) {
+                const q = `q${i}`;
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+
+                if (selected) {
+                    const userAnswer = selected.value;
+                    if (userAnswer === answers[q]) {
+                        score++;
+                    }
+                }
+            }
+
+            feedback += `You answered ${score} out of 20 questions correctly.`;
+            document.getElementById('feedback').innerHTML = feedback;
+        }
+    </script>
+</body>
+</html>

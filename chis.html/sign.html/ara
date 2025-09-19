@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arabic Learning Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #9e2a2f;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        main {
+            padding: 20px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #9e2a2f;
+        }
+
+        .question {
+            margin-bottom: 15px;
+        }
+
+        .question h3 {
+            font-size: 18px;
+        }
+
+        .question input {
+            margin-right: 10px;
+        }
+
+        button {
+            background-color: #9e2a2f;
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #7d1e1b;
+        }
+
+        #feedback {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #e9e9e9;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Arabic Learning Quiz</h1>
+    </header>
+
+    <main>
+        <form id="quizForm">
+            <!-- Question 1 -->
+            <div class="question">
+                <h3>1. What is the first letter of the Arabic alphabet?</h3>
+                <input type="radio" name="q1" value="A" id="q1A"><label for="q1A">A. Alif</label><br>
+                <input type="radio" name="q1" value="B" id="q1B"><label for="q1B">B. Ba</label><br>
+                <input type="radio" name="q1" value="C" id="q1C"><label for="q1C">C. Jeem</label><br>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="question">
+                <h3>2. Which direction is Arabic written?</h3>
+                <input type="radio" name="q2" value="A" id="q2A"><label for="q2A">A. Left to right</label><br>
+                <input type="radio" name="q2" value="B" id="q2B"><label for="q2B">B. Right to left</label><br>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question">
+                <h3>3. What is the root of the word "كتاب" (Kitaab)?</h3>
+                <input type="radio" name="q3" value="A" id="q3A"><label for="q3A">A. K-T-B</label><br>
+                <input type="radio" name="q3" value="B" id="q3B"><label for="q3B">B. S-M-R</label><br>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="question">
+                <h3>4. Which of these is the Arabic word for "book"?</h3>
+                <input type="radio" name="q4" value="A" id="q4A"><label for="q4A">A. Kitab</label><br>
+                <input type="radio" name="q4" value="B" id="q4B"><label for="q4B">B. Maktabah</label><br>
+                <input type="radio" name="q4" value="C" id="q4C"><label for="q4C">C. Jameelah</label><br>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="question">
+                <h3>5. Which letter corresponds to the sound "b" in Arabic?</h3>
+                <input type="radio" name="q5" value="A" id="q5A"><label for="q5A">A. Ba</label><br>
+                <input type="radio" name="q5" value="B" id="q5B"><label for="q5B">B. Jeem</label><br>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="question">
+                <h3>6. What is the meaning of the word "مكتبة" (Maktabah)?</h3>
+                <input type="radio" name="q6" value="A" id="q6A"><label for="q6A">A. Library</label><br>
+                <input type="radio" name="q6" value="B" id="q6B"><label for="q6B">B. House</label><br>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="question">
+                <h3>7. What does "أنا أحب اللغة العربية" (Ana uhibb al-lugha al-arabiyya) mean?</h3>
+                <input type="radio" name="q7" value="A" id="q7A"><label for="q7A">A. I love the Arabic language</label><br>
+                <input type="radio" name="q7" value="B" id="q7B"><label for="q7B">B. I am learning Arabic</label><br>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="question">
+                <h3>8. What is the Arabic word for "you" (masculine)?</h3>
+                <input type="radio" name="q8" value="A" id="q8A"><label for="q8A">A. أنت (Anta)</label><br>
+                <input type="radio" name="q8" value="B" id="q8B"><label for="q8B">B. أنتم (Antum)</label><br>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="question">
+                <h3>9. Which word means "sky" in Arabic?</h3>
+                <input type="radio" name="q9" value="A" id="q9A"><label for="q9A">A. السماء (Al-sama')</label><br>
+                <input type="radio" name="q9" value="B" id="q9B"><label for="q9B">B. الأرض (Al-ard)</label><br>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="question">
+                <h3>10. Which of these letters is written differently when it’s at the beginning of a word?</h3>
+                <input type="radio" name="q10" value="A" id="q10A"><label for="q10A">A. Ba</label><br>
+                <input type="radio" name="q10" value="B" id="q10B"><label for="q10B">B. Alif</label><br>
+            </div>
+
+            <!-- Question 11 -->
+            <div class="question">
+                <h3>11. Which Arabic letter sounds like "t" in English?</h3>
+                <input type="radio" name="q11" value="A" id="q11A"><label for="q11A">A. Ta</label><br>
+                <input type="radio" name="q11" value="B" id="q11B"><label for="q11B">B. Tha</label><br>
+            </div>
+
+            <!-- Question 12 -->
+            <div class="question">
+                <h3>12. What does "أنتِ طالبة" (Anti taalibah) mean?</h3>
+                <input type="radio" name="q12" value="A" id="q12A"><label for="q12A">A. You are a student (female)</label><br>
+                <input type="radio" name="q12" value="B" id="q12B"><label for="q12B">B. You are a teacher</label><br>
+            </div>
+
+            <!-- Question 13 -->
+            <div class="question">
+                <h3>13. Which is the Arabic word for "beautiful"?</h3>
+                <input type="radio" name="q13" value="A" id="q13A"><label for="q13A">A. Jameelah</label><br>
+                <input type="radio" name="q13" value="B" id="q13B"><label for="q13B">B. Saher</label><br>
+            </div>
+
+            <!-- Question 14 -->
+            <div class="question">
+                <h3>14. Which word means "cat" in Arabic?</h3>
+                <input type="radio" name="q14" value="A" id="q14A"><label for="q14A">A. Qitt</label><br>
+                <input type="radio" name="q14" value="B" id="q14B"><label for="q14B">B. Kalb</label><br>
+            </div>
+
+            <!-- Question 15 -->
+            <div class="question">
+                <h3>15. What is the Arabic word for "good morning"?</h3>
+                <input type="radio" name="q15" value="A" id="q15A"><label for="q15A">A. Sabah al-khair</label><br>
+                <input type="radio" name="q15" value="B" id="q15B"><label for="q15B">B. Masa' al-khair</label><br>
+            </div>
+
+            <!-- Question 16 -->
+            <div class="question">
+                <h3>16. Which letter is silent in the word "السلام" (As-Salaam)?</h3>
+                <input type="radio" name="q16" value="A" id="q16A"><label for="q16A">A. Alif</label><br>
+                <input type="radio" name="q16" value="B" id="q16B"><label for="q16B">B. Lam</label><br>
+            </div>
+
+            <!-- Question 17 -->
+            <div class="question">
+                <h3>17. Which word means "peace" in Arabic?</h3>
+                <input type="radio" name="q17" value="A" id="q17A"><label for="q17A">A. Salaam</label><br>
+                <input type="radio" name="q17" value="B" id="q17B"><label for="q17B">B. Hala</label><br>
+            </div>
+
+            <!-- Question 18 -->
+            <div class="question">
+                <h3>18. What does "كيف حالك؟" (Kayfa halak?) mean?</h3>
+                <input type="radio" name="q18" value="A" id="q18A"><label for="q18A">A. How are you?</label><br>
+                <input type="radio" name="q18" value="B" id="q18B"><label for="q18B">B. Where are you from?</label><br>
+            </div>
+
+            <!-- Question 19 -->
+            <div class="question">
+                <h3>19. Which of these is a question word in Arabic?</h3>
+                <input type="radio" name="q19" value="A" id="q19A"><label for="q19A">A. Ma</label><br>
+                <input type="radio" name="q19" value="B" id="q19B"><label for="q19B">B. Fi</label><br>
+            </div>
+
+            <!-- Question 20 -->
+            <div class="question">
+                <h3>20. What is the Arabic word for "friend"?</h3>
+                <input type="radio" name="q20" value="A" id="q20A"><label for="q20A">A. Sadeeq</label><br>
+                <input type="radio" name="q20" value="B" id="q20B"><label for="q20B">B. Ahl</label><br>
+            </div>
+
+            <button type="button" onclick="submitQuiz()">Submit Quiz</button>
+        </form>
+
+        <div id="feedback"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Learn Arabic. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Answer keys
+        const answers = {
+            q1: 'A',
+            q2: 'B',
+            q3: 'A',
+            q4: 'A',
+            q5: 'A',
+            q6: 'A',
+            q7: 'A',
+            q8: 'A',
+            q9: 'A',
+            q10: 'A',
+            q11: 'A',
+            q12: 'A',
+            q13: 'A',
+            q14: 'A',
+            q15: 'A',
+            q16: 'A',
+            q17: 'A',
+            q18: 'A',
+            q19: 'A',
+            q20: 'A',
+        };
+
+        function submitQuiz() {
+            let score = 0;
+            let feedback = '';
+
+            // Loop through the answers
+            for (let i = 1; i <= 20; i++) {
+                const q = `q${i}`;
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+
+                if (selected) {
+                    const userAnswer = selected.value;
+                    if (userAnswer === answers[q]) {
+                        score++;
+                    }
+                }
+            }
+
+            feedback += `You answered ${score} out of 20 questions correctly.`;
+            document.getElementById('feedback').innerHTML = feedback;
+        }
+    </script>
+</body>
+</html>
